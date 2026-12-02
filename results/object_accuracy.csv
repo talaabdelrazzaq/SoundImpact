@@ -1,0 +1,7 @@
+object_id,KNN_basic,KNN_basic_mfcc,RF_basic,RF_basic_mfcc,baseline
+metal_01,0.6,0.0,0.9,0.9,1.0
+metal_07,0.3,0.4,0.2,0.3,1.0
+plastic_04,0.8,0.7,0.9,0.8,0.0
+plastic_08,0.1,0.1,0.1,0.1,0.0
+wood_01,0.2,0.7,0.1,0.9,0.0
+wood_06,0.7,0.8,0.6,0.9,0.0

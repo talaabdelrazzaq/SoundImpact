@@ -1,0 +1,5 @@
+model,cv_macro_f1,parameters
+KNN_basic,0.6078101605105389,"{'model__n_neighbors': 5, 'model__weights': 'distance'}"
+RF_basic,0.6251265618654473,"{'max_depth': 5, 'n_estimators': 100}"
+KNN_basic_mfcc,0.5363669408019254,"{'model__n_neighbors': 7, 'model__weights': 'distance'}"
+RF_basic_mfcc,0.5726931512771655,"{'max_depth': 5, 'n_estimators': 200}"
