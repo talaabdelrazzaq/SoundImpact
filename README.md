@@ -39,3 +39,6 @@ Install the required libraries:
 `pip install numpy pandas matplotlib librosa soundfile scipy scikit-learn imageio-ffmpeg joblib jupyter`
 
 Open `SoundImpact.ipynb` in Jupyter Notebook or VS Code and run the cells in order.
+## Dataset License
+
+CC BY 4.0
